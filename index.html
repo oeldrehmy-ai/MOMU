@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MOMU Perfume</title>
+<meta name="description" content="MOMU Perfume: عطور MOMU بأسعارها، اختار عطرك واطلبه أونلاين.">
+<meta property="og:title" content="MOMU Perfume">
+<meta name="claude:search" content="MOMU Perfume، متجر عطور بتصميم أخضر وذهبي: تقلّب بين صور العطور وأسعارها، سلة تسوق، وطلب على واتساب.">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button id="menu">☰ Collections</button>
+<aside id="side" aria-label="Collections">
+ <h2>Collection</h2>
+ <button data-c="all">كل العطور</button>
+ <button data-c="men">For Men</button>
+ <button data-c="women">For Women</button>
+ <button data-c="boxes">Perfume Boxes</button>
+</aside>
+<main>
+<header>
+ <h1 class="logo" dir="ltr">MOMU <span>Perfume</span></h1>
+ <a class="btn cartbtn" href="#order">السلة (<span id="count">0</span>)</a>
+</header>
+<section class="show" id="show">
+ <div class="pic" id="pic"></div>
+ <div class="info"><h2 id="name"></h2><p id="desc"></p><div class="price" id="price"></div><button id="add">أضف للسلة</button></div>
+</section>
+<div class="nav" id="arrows"><button class="alt" id="prev">السابق</button><button class="alt" id="next">التالي</button></div>
+<h2 class="title" id="title"></h2>
+<p id="empty" hidden>لسه مفيش عطور في الكولكشن ده.</p>
+<div class="grid" id="grid"></div>
+<div class="cols" id="order">
+ <section class="box"><h2>سلة التسوق</h2><div id="cart"></div><p id="ship"></p><p class="price" id="total"></p></section>
+ <section class="box"><h2>إتمام الطلب</h2>
+  <input type="text" id="cn" placeholder="الاسم" aria-label="الاسم">
+  <input type="tel" id="cp" placeholder="رقم الموبايل" aria-label="رقم الموبايل">
+  <textarea id="ca" placeholder="العنوان بالكامل: المحافظة، المدينة، الشارع، رقم العمارة والشقة" aria-label="العنوان"></textarea>
+  <p>اختار طريقة الدفع وهنحوّلك على واتساب لتأكيد الطلب:</p>
+  <div class="paybtns"><button data-pay="فودافون كاش">فودافون كاش</button><button data-pay="إنستا باي">إنستا باي</button><button data-pay="الدفع عند الاستلام">الدفع عند الاستلام</button></div>
+  <p id="msg" role="status"></p>
+ </section>
+</div>
+</main>
+<script src="products.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
