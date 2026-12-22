@@ -56,3 +56,13 @@ header{padding-top:56px}
 #empty{text-align:center}
 .paybtns{display:grid;gap:10px;margin:12px 0}
 #ship{color:var(--mute);margin:10px 0 0}
+
+/* ===== خلفيات MoMu ===== */
+.scene{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:#0c0f0d}
+.scene .move{position:absolute;inset:-60px 0;will-change:transform}
+.scene i{position:absolute;inset:0;background:center/cover no-repeat;opacity:0;transition:opacity 1.4s ease;animation:zoom 22s ease-in-out infinite alternate}
+.scene i.on{opacity:1}
+.scene:after{content:"";position:absolute;inset:0;background:linear-gradient(#07100ec4,#07100e99 45%,#07100ed9)}
+@keyframes zoom{to{transform:scale(1.12)}}
+.box,.card{background:#0f2622d9;backdrop-filter:blur(6px)}
+h1,h2,#desc,.price{text-shadow:0 2px 12px #000a}
