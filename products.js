@@ -8,7 +8,7 @@ const PRODUCTS = [
   { name:'CREED ', price:1600, img:'CREED Avantus 100ml.jpg',type:'men', desc:'Avantus - 100ml ' },
   { name:'JEAN PAUL ', price:1800, img:'JEAN PAUL Gaultiet Scandal Le Parfum.jpg',type:'women', desc:'Gaultiet Scandal Le Parfum - 100ml    ' },
   { name:'Assaf Arrogate',   price:2750, img:'Assaf Arrogate Pink Set 200ml.jpg',type:'boxes', desc:'Pink Set - 200ml' },
-  { name:'ASSAF',  price:2800, img:'ASSAF.jpg',type:'boxes', desc:' LA BELLE EDP - 100ml ' },
+  { name:'ASSAF Collection',  price:2800, img:'ASSAF.jpg',type:'boxes', desc:' LA BELLE EDP - 100ml ' },
   { name:'Stronger With You ', price:1550, img:'Armani Stronger With You Intensely EDP 100ml.jpg',type:'men', desc:'Armani Stronger With You Intensely EDP - 100ml ' },
   { name:'TOM FORD ', price:1650, img:'TOM FORD.jpg',type:'men', desc:'Gaultiet Scandal Le Parfum - 100ml    ' }, 
   { name:'Louis Vuitton',   price:1800, img:'Louis Vuitton Imagination 100 ml.jpg',type:'men', desc:'Louis Vuitton Imagination - 100 ml' },
