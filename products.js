@@ -25,7 +25,7 @@ const PRODUCTS = [
   { name:'Kilian Angels ', price:1730, img:'Kilian Angels Share Edp -  100ml.jpg',type:'women', desc:'Kilian Angels Share Edp -  50ml.jpg    ' },
   { name:'Marly Althair',  price:1620, img:'Parfume de Marly Althair Eau de parfum For men.jpg',type:'men', desc:'Parfume de Marly Althair Eau de parfum For men - 100ml ' },
   { name:'Billie Eilish Perfume ', price:2550, img:'Billie Eilish Perfume for women - 30 ml.jpg',type:'boxes', desc:'Billie Eilish Perfume for women - 30 ml ' },
-  { name:'Gucci Guilty ', price:1820, img:'Gucci Guilty Eau de Parfum Intense - 90ml.jpg',type:'men', desc:'Gucci Guilty Eau de Parfum Intense - 90ml    ' },
+  { name:'Gucci Guilty', price:1820, img:'Gucci Guilty Eau de Parfum Intense - 90ml.jpg',type:'men', desc:'Gucci Guilty Eau de Parfum Intense - 90ml    ' },
   { name:'Chanel Bleu ' , price: 1600, img:'Chanel Bleu De Chanel Edp - 100 ml.jpg',type:'men',desc:'Chanel Bleu De Chanel Edp - 100 ml' },
   { name:'KAYALI ' , price: 1650, img:'KAYALI Vanilla 28 Eau De Parfum - 100ml.jpg',type:'women',desc:'KAYALI Vanilla 28 Eau De Parfum - 100ml' },
   { name:'Jean Paul Gaultier Divine ' , price: 1800, img:'Jean Paul Gaultier Divine Le Parfum - 100ml.jpg',type:'women',desc:'Jean Paul Gaultier Divine Le Parfum - 100ml' },
@@ -88,4 +88,4 @@ const PRODUCTS = [
 
 ];
 
- PRODUCTS.sort((a, b) => a.name.localeCompare(b.name, ['ar', 'en']));
+PRODUCTS.sort((a, b) => a.name.trim().localeCompare(b.name.trim(), 'en'));
