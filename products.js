@@ -4,7 +4,7 @@ const SHOP = { whatsapp:'201026247422', vodafone:'01026247422', instapay:'mo2men
 // لكل عطر سطر: الاسم، السعر، الصورة (جوه فولدر images)، والوصف (اختياري)
 const PRODUCTS = [
   { name:'Valentino Uomo',   price:1650, img:'Valentino Uomo Born in Roma EDP Intense For Men.jpg',type:'men', desc:'Born in Roma EDP Intense For Men - 100ml' },
-  { name:' JEAN PAUL',  price:2000, img:'JEAN PAUL Gaultier LA BELLE EDP 100ml.jpg',type:'women', desc:'Gaultier LA BELLE EDP - 100ml ' },
+  { name:' JEAN PAUL',  price:1790, img:'JEAN PAUL Gaultier LA BELLE EDP 100ml.jpg',type:'women', desc:'Gaultier LA BELLE EDP - 100ml ' },
   { name:'CREED ', price:1600, img:'CREED Avantus 100ml.jpg',type:'men', desc:'Avantus - 100ml ' },
   { name:'JEAN PAUL ', price:1800, img:'JEAN PAUL Gaultiet Scandal Le Parfum.jpg',type:'women', desc:'Gaultiet Scandal Le Parfum - 100ml    ' },
   { name:'Assaf Arrogate',   price:2750, img:'Assaf Arrogate Pink Set 200ml.jpg',type:'boxes', desc:'Pink Set - 200ml' },
@@ -72,3 +72,5 @@ const PRODUCTS = [
   { name:'Dolce & Gabbana Light Blue' , price: 1750, img:'Dolce & Gabbana Light Blue Eau de Toilette for woman - 100ml.jpg',type:'women',desc:'Dolce & Gabbana Light Blue Eau de Toilette for woman - 100ml' },
   
 ];
+
+ PRODUCTS.sort((a, b) => a.name.localeCompare(b.name, ['ar', 'en']));
