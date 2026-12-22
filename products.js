@@ -29,7 +29,7 @@ const PRODUCTS = [
   { name:'Chanel Bleu ' , price: 1600, img:'Chanel Bleu De Chanel Edp - 100 ml.jpg',type:'men',desc:'Chanel Bleu De Chanel Edp - 100 ml' },
   { name:'KAYALI ' , price: 1650, img:'KAYALI Vanilla 28 Eau De Parfum - 100ml.jpg',type:'women',desc:'KAYALI Vanilla 28 Eau De Parfum - 100ml' },
   { name:'Jean Paul Gaultier Divine ' , price: 1800, img:'Jean Paul Gaultier Divine Le Parfum - 100ml.jpg',type:'women',desc:'Jean Paul Gaultier Divine Le Parfum - 100ml' },
-  { name:'ASSAF Arrogate Collection ' , price: 2560, img:'ASSAF Arrogate Collection Set - 50 ml.jpg',type:'women',desc:'ASSAF Arrogate Collection Set - 50 ml' },
+  { name:'ASSAF Arrogate Collection ' , price: 2560, img:'ASSAF Arrogate Collection Set - 50 ml.jpg',type:'boxes',desc:'ASSAF Arrogate Collection Set - 50 ml' },
   { name:'Yves Saint Laurent ' , price: 1650, img:'Yves Saint Laurent Y Eau de Parfum For Men - 100 ml.jpg',type:'men',desc:'Yves Saint Laurent Y Eau de Parfum For Men - 100 ml' },
   { name:'Valentino Donna  ' , price: 1550, img:'Valentino Donna Pink Pp - 100 ml.jpg',type:'women',desc:'Valentino Donna Pink Pp - 100 ml' },
   { name:'IBRAQ Moon Collection ' , price: 2400, img:'The Moon Collection  Perfume Set By IBRAQ.jpg',type:'boxes',desc:'The Moon Collection  Perfume Set By IBRAQ' },
