@@ -4,7 +4,7 @@ const SHOP = { whatsapp:'201026247422', vodafone:'01026247422', instapay:'mo2men
 // لكل عطر سطر: الاسم، السعر، الصورة (جوه فولدر images)، والوصف (اختياري)
 const PRODUCTS = [
   { name:'Valentino Uomo',   price:1650, img:'Valentino Uomo Born in Roma EDP Intense For Men.jpg',type:'men', desc:'Born in Roma EDP Intense For Men - 100ml' },
-  { name:' JEAN PAUL',  price:1790, img:'JEAN PAUL Gaultier LA BELLE EDP 100ml.jpg',type:'women', desc:'Gaultier LA BELLE EDP - 100ml ' },
+  { name:' JEAN PAUL',  price:2000, img:'JEAN PAUL Gaultier LA BELLE EDP 100ml.jpg',type:'women', desc:'Gaultier LA BELLE EDP - 100ml ' },
   { name:'CREED ', price:1600, img:'CREED Avantus 100ml.jpg',type:'men', desc:'Avantus - 100ml ' },
   { name:'JEAN PAUL ', price:1800, img:'JEAN PAUL Gaultiet Scandal Le Parfum.jpg',type:'women', desc:'Gaultiet Scandal Le Parfum - 100ml    ' },
   { name:'Assaf Arrogate',   price:2750, img:'Assaf Arrogate Pink Set 200ml.jpg',type:'boxes', desc:'Pink Set - 200ml' },
@@ -52,8 +52,7 @@ const PRODUCTS = [
   { name:'Dior Homme Intense ' , price: 1500, img:'Dior Homme Intense Eau de Parfum - 100ml.jpg',type:'men',desc:'Dior Homme Intense Eau de Parfum - 100ml' },
   { name:'Carolina Herrera ' , price: 1560, img:'Carolina Herrera Good Girl Dazzling Garden.jpg',type:'women',desc:'Carolina Herrera Good Girl Dazzling Garden - 100 ml' },
   { name:'Nasomatto Black Afgano ' , price: 1450, img:'Black Afgano Extrait de Parfum by Nasomatto - 30 ml.jpg',type:'men',desc:'Black Afgano Extrait de Parfum by Nasomatto - 30 ml' },
-  { name:'Assaf Arrogate Pink ' , price: 1540, img:'Assaf Arrogate Pink Eau de parfum - 200ml.jpg',type:'women',desc:'Assaf Arrogate Pink Eau de parfum - 200ml' },
-  
+  { name:'Assaf Arrogate Pink ' , price: 1540, img:'Assaf Arrogate Pink Eau de parfum - 200ml.jpg',type:'women',desc:'Assaf Arrogate Pink Eau de parfum - 200ml' },  
   { name:'Azzaro Wanted ' , price: 1675, img:'Azzaro Wanted by Night Eau de Parfum - 100ml.jpg',type:'men',desc:'Azzaro Wanted by Night Eau de Parfum - 100ml' },
   { name:'Azzaro The Most Wanted' , price: 1600, img:'Azzaro The Most Wanted Eau de Parfum Intence - 100ml.jpg',type:'men',desc:'Azzaro The Most Wanted Eau de Parfum Intence - 100ml' },
   { name:'Azzaro Wanted de Toilette ' , price: 1650, img:'Azzaro Wanted Eau de Toilette for men - 100ml.jpg',type:'men',desc:'Azzaro Wanted Eau de Toilette for men - 100ml' },
@@ -63,14 +62,30 @@ const PRODUCTS = [
   { name:"Dior J'adore de Alcohol " , price: 1550, img:'Dior Jadore Parfum dEau Alcohol - 100ml.jpg',type:'women',desc:"Dior J'adore Parfum dEau Alcohol - 100ml" },
   { name:'Sauvage Eau de Toilette  ' , price: 1650, img:'Sauvage Eau de Toilette Forte for men - 100ml.jpg',type:'men',desc:'Sauvage Eau de Toilette Forte for men - 100ml' },
   { name:'Dolce & Gabbana ' , price: 1620, img:'Dolce & Gabbana The One Royal Night for men - 100ml.jpg',type:'men',desc:'Dolce & Gabbana The One Royal Night for men - 100ml' },
-  { name:'Dolce & Gabbana K EDP' , price: 1600, img:'Dolce&Gabbana K EDP For Men - 100ml.jpg',type:'men',desc:'Dolce & Gabbana K EDP For Men - 100ml' },
-  
+  { name:'Dolce & Gabbana K EDP' , price: 1600, img:'Dolce&Gabbana K EDP For Men - 100ml.jpg',type:'men',desc:'Dolce & Gabbana K EDP For Men - 100ml' }, 
   { name:'Dolce & Gabbana The One Gold' , price: 1600, img:'Dolce & Gabbana The One Gold For Men - 100ml.jpg',type:'men',desc:'Dolce & Gabbana The One Gold For Men - 100ml' },
   { name:'Dolce & Gabbana The One Mysterious Night' , price: 1620, img:'Dolce & Gabbana The One Mysterious Night Eau de Parfum for women - 100ml.jpg',type:'women',desc:'Dolce & Gabbana The One Mysterious Night Eau de Parfum for women - 100ml' },
-  { name:'Dolce & Gabbana Light Blue' , price: 1650, img:'Dolce & Gabbana Light Blue Eau Intence Pour Homme for unisex - 100ml.jpg',type:'both',desc:'Dolce & Gabbana Light Blue Eau Intence Pour Homme for unisex - 100ml.jpg' },
+  { name:'Dolce & Gabbana Light Blue' , price: 1650, img:'Dolce & Gabbana Light Blue Eau Intence Pour Homme for unisex - 100ml.jpg',type:'both',desc:'Dolce & Gabbana Light Blue Eau Intence Pour Homme for unisex - 100ml' },
   { name:'Dolce & Gabbana Queen' , price: 1650, img:'Dolce & Gabbana Queen For Women - 100 ml.jpg',type:'women',desc:'Dolce & Gabbana Queen For Women - 100 ml' },
-  { name:'Dolce & Gabbana Light Blue' , price: 1750, img:'Dolce & Gabbana Light Blue Eau de Toilette for woman - 100ml.jpg',type:'women',desc:'Dolce & Gabbana Light Blue Eau de Toilette for woman - 100ml' },
-  
+  { name:'Dolce & Gabbana de Toilette' , price: 1750, img:'Dolce & Gabbana Light Blue Eau de Toilette for woman - 100ml.jpg',type:'women',desc:'Dolce & Gabbana Light Blue Eau de Toilette for woman - 100ml' },
+  { name:'Dolce & Gabbana The Only One 2 ' , price: 1700, img:'Dolce & Gabbana The Only One 2 Eau de Parfum For Woman - 100ml.jpg',type:'women',desc:'Dolce & Gabbana The Only One 2 Eau de Parfum For Woman - 100ml' },
+  { name:'Dolce & Gabbana Luminous Night' , price: 1750, img:'Dolce & Gabbana The One Luminous Night Eau de Parfum - 100 ml.jpg',type:'women',desc:'Dolce & Gabbana The One Luminous Night Eau de Parfum - 100 ml' },
+  { name:'Dolce & Gabbana The One' , price: 1720, img:'Dolce & Gabbana The One For Men Eau de parfum - 100ml.jpg',type:'men',desc:'Dolce & Gabbana The One For Men Eau de parfum - 100ml' },
+  { name:'Xerjoff XJ Naxos' , price: 1620, img:'Xerjoff XJ Naxos Eau de Parfum for unisex - 100ml.jpg',type:'both',desc:'Xerjoff XJ Naxos Eau de Parfum for unisex - 100ml' },
+  { name:'Xerjof x Lamborghini Perseveranza' , price: 1700, img:'Xerjof x Lamborghini Perseveranza For unisex - 100ml.jpg',type:'both',desc:'Xerjof x Lamborghini Perseveranza For unisex - 100ml' },
+  { name:'Xerjoff Wardasina' , price: 1600, img:'Xerjoff Wardasina Eau de Parfum for Unisex - 100ml.jpg',type:'both',desc:'Xerjoff Wardasina Eau de Parfum for Unisex - 100ml' },
+  { name:'Xerjoff Lamborghini de  Fierezza' , price: 1710, img:'Xerjoff Lamborghini de  Fierezza Eau de Parfum for Unisex - 100ml.jpg',type:'both',desc:'Xerjoff Lamborghini de  Fierezza Eau de Parfum for Unisex - 100ml' },
+  { name:'Xerjoff Xerjoff Muse' , price: 1580, img:'Xerjoff Xerjoff Muse Eau de Parfum for Unisex- 100ml.jpg',type:'both',desc:'Xerjoff Xerjoff Muse Eau de Parfum for Unisex- 100ml.jpg' },
+  { name:'Xerjoff Erba Pura ' , price: 1600, img:'Xerjoff Erba Pura Eau de Parfum for Unisex- 100ml.jpg',type:'both',desc:'Xerjoff Erba Pura Eau de Parfum for Unisex- 100ml' },
+  { name:'Xerjoff Opera Nero70 ' , price: 1620, img:'Xerjoff Opera Nero70 Eau de Parfum for Unisex- 100ml.jpg',type:'both',desc:'Xerjoff Opera Nero70 Eau de Parfum for Unisex- 100ml' },
+  { name:'Xerjoff Alexandria II ' , price: 1650, img:'Xerjoff Alexandria II Eau de Parfum for Unisex- 100ml.jpg',type:'both',desc:'Xerjoff Alexandria II Eau de Parfum for Unisex- 100ml' },
+  { name:'Xerjoff Lamborghini Avanguardia' , price: 1750, img:'Xerjoff Lamborghini Avanguardia Eau de Parfum for Unisex- 100ml.jpg',type:'both',desc:'Xerjoff Lamborghini Avanguardia Eau de Parfum for Unisex- 100ml' },
+  { name:'Hawas Rouge  Rasasi ' , price: 1600, img:'Hawas Rouge  Rasasi Eau de Parfum for women - 100ml.jpg',type:'women',desc:'Hawas Rouge  Rasasi Eau de Parfum for women - 100ml' },
+  { name:'Hawas Elixir Rasasi ' , price: 1610, img:'Hawas Elixir Rasasi Eau de Parfum for women - 100ml.jpg',type:'women',desc:'Hawas Elixir Rasasi Eau de Parfum for women - 100ml' },
+  { name:'Hawas Lava Gold Rasasi ' , price: 1650, img:'Hawas Lava Gold Rasasi Eau de Parfum for men- 100ml.jpg',type:'men',desc:'Hawas Lava Gold Rasasi Eau de Parfum for men- 100ml' },
+
+
+
 ];
 
  PRODUCTS.sort((a, b) => a.name.localeCompare(b.name, ['ar', 'en']));
