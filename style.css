@@ -66,3 +66,10 @@ header{padding-top:56px}
 @keyframes zoom{to{transform:scale(1.12)}}
 .box,.card{background:#0f2622d9;backdrop-filter:blur(6px)}
 h1,h2,#desc,.price{text-shadow:0 2px 12px #000a}
+
+/* الصور تظهر من تحت */
+.pic img,.thumb img,.slide img{object-position:center bottom!important}
+#desc{max-height:230px;overflow-y:auto}
+/* الصورة على قد إطار الكارت بالظبط، والقص من فوق */
+#grid button.thumb{position:relative}
+#grid .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom!important}

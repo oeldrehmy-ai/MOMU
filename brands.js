@@ -10,7 +10,7 @@ const RULES=[['Jean Paul Gaultier',/jean\s*paul/i],['Valentino',/valentino/i],['
 const brandOf=x=>x.brand||(RULES.find(([,r])=>r.test(x.name+' '+x.img))||['Other'])[0];
 const CATS=[['all','كل العطور'],['men','For Men'],['women','For Women'],['both','Unisex'],['boxes','Perfume Boxes']];
 let brand=null;
-const INFO={"Jean Paul Gaultier": "دار فرنسية جريئة، مشهورة بزجاجات على شكل الجسم وعطور Le Male وLa Belle.", "Valentino": "أناقة إيطالية من روما تمزج الكلاسيكية بروح الشباب.", "Creed": ". 1760 دار عطور عريقة ترجع جذورها لسنة Aventus ، وأيقونتها ", "Assaf": "دار عطور عربية بتشكيلات وأطقم ذات طابع فاخر.", "Armani": "بساطة إيطالية راقية في كل تفصيلة.", "Tom Ford": "فخامة أمريكية جريئة وحضور قوي.", "Louis Vuitton": "دار فرنسية فاخرة، عطورها مستوحاة من السفر.", "Ibrahim Al Qurashi": "اسم عربي معروف في العود والعطور الشرقية.", "Viktor&Rolf": "دار هولندية مبتكرة بلمسة فنية.", "Yves Saint Laurent": "رمز الأناقة الباريسية الجريئة.", "Hersh": "عطور بطابع أنثوي حلو وعصري.", "Kayali": "أسستها منى قطان، وعطورها معمولة علشان تتخلط ببعض.", "Kilian": "فخامة باريسية مستوحاة من إرث صناعة الكونياك.", "Parfums de Marly": "دار فرنسية مستوحاة من فخامة البلاط الملكي في القرن الـ18.", "Billie Eilish": "عطور المغنية بيلي إيليش بروح دافية وشبابية.", "Gucci": "إبداع إيطالي يجمع التراث بالجرأة.", "Chanel": "أيقونة الأناقة الفرنسية الخالدة.", "Dolce & Gabbana": "روح صقلية والبحر المتوسط في زجاجة.", "Dior": " . Sauvage لـ J’adore دار فرنسية رمز للرقي، من  ", "Mancera": "دار باريسية بعطور مركزة ذات طابع شرقي.", "Lattafa": "دار إماراتية مشهورة بعطور شرقية غنية.", "Carolina Herrera": ". Good Girl أناقة نيويورك الأنثوية، وصاحبة ", "Nasomatto": "دار مستقلة من أمستردام بعطور مركزة وغامضة.", "Azzaro": "روح فرنسية متوسطية مليانة طاقة.", "Xerjoff": "دار إيطالية فاخرة تهتم بأدق التفاصيل والخامات.", "Rasasi": ". Hawas دار إماراتية عريقة، وصاحبة سلسلة ", "Versace": "جرأة إيطالية وبريق لافت.", "Other": "تشكيلة مختارة من العطور."};
+const INFO={"Jean Paul Gaultier": ". Le Male و La Belle دار فرنسية جريئة، مشهورة بزجاجات على شكل الجسم وعطور .", "Valentino": "أناقة إيطالية من روما تمزج الكلاسيكية بروح الشباب.", "Creed": ". 1760 دار عطور عريقة ترجع جذورها لسنة Aventus ، وأيقونتها ", "Assaf": "دار عطور عربية بتشكيلات وأطقم ذات طابع فاخر.", "Armani": "بساطة إيطالية راقية في كل تفصيلة.", "Tom Ford": "فخامة أمريكية جريئة وحضور قوي.", "Louis Vuitton": "دار فرنسية فاخرة، عطورها مستوحاة من السفر.", "Ibrahim Al Qurashi": "اسم عربي معروف في العود والعطور الشرقية.", "Viktor&Rolf": "دار هولندية مبتكرة بلمسة فنية.", "Yves Saint Laurent": "رمز الأناقة الباريسية الجريئة.", "Hersh": "عطور بطابع أنثوي حلو وعصري.", "Kayali": "أسستها منى قطان، وعطورها معمولة علشان تتخلط ببعض.", "Kilian": "فخامة باريسية مستوحاة من إرث صناعة الكونياك.", "Parfums de Marly": "دار فرنسية مستوحاة من فخامة البلاط الملكي في القرن الـ18.", "Billie Eilish": "عطور المغنية بيلي إيليش بروح دافية وشبابية.", "Gucci": "إبداع إيطالي يجمع التراث بالجرأة.", "Chanel": "أيقونة الأناقة الفرنسية الخالدة.", "Dolce & Gabbana": "روح صقلية والبحر المتوسط في زجاجة.", "Dior": " . Sauvage لـ J’adore دار فرنسية رمز للرقي، من  ", "Mancera": "دار باريسية بعطور مركزة ذات طابع شرقي.", "Lattafa": "دار إماراتية مشهورة بعطور شرقية غنية.", "Carolina Herrera": ". Good Girl أناقة نيويورك الأنثوية، وصاحبة ", "Nasomatto": "دار مستقلة من أمستردام بعطور مركزة وغامضة.", "Azzaro": "روح فرنسية متوسطية مليانة طاقة.", "Xerjoff": "دار إيطالية فاخرة تهتم بأدق التفاصيل والخامات.", "Rasasi": ". Hawas دار إماراتية عريقة، وصاحبة سلسلة ", "Versace": "جرأة إيطالية وبريق لافت.", "Other": "تشكيلة مختارة من العطور."};
 const money=x=>(x.oldPrice?'<s>'+x.oldPrice+' جنيه</s> ':'')+'<span>'+x.price+' جنيه</span>';
 const priced=(e,x)=>{e.innerHTML=money(x);return e};
 
@@ -19,10 +19,11 @@ document.head.append(Object.assign(document.createElement('style'),{textContent:
 #back{display:block;position:sticky;top:calc(var(--bar,70px) + 10px);z-index:15;width:max-content;margin:0 auto 14px;padding:13px 34px;font-size:18px;background:#0a1b19f0;box-shadow:0 10px 28px #000a}
 #back:hover{background:#17352f}
 s{opacity:.55;font-size:.75em;margin-inline-end:6px}
+.promo{text-align:center;margin:0 0 18px;border-color:var(--gold)}.promo p{margin:0}
 .binfo{text-align:center;max-width:620px;margin:0 auto 18px;font-size:18px;color:var(--mute)}
 .cap p{margin:4px 0;font-size:14px;line-height:1.6}
-#grid{grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:22px}
-#grid .thumb{height:270px}#grid .card h3{font-size:23px}#grid .card p{font-size:19px}
+#grid{grid-template-columns:repeat(auto-fill,minmax(min(270px,100%),1fr));gap:24px}
+#grid .thumb{height:350px}#grid .card h3{font-size:23px}#grid .card p{font-size:19px}
 #brands{margin:10px 0 46px;direction:ltr;text-align:center}
 .stage{position:relative;height:460px;overflow:hidden;touch-action:pan-y;user-select:none}
 .slide{position:absolute;top:18px;left:50%;width:min(300px,68vw);height:420px;margin-left:calc(min(300px,68vw) / -2);padding:0;overflow:hidden;border-radius:999px 999px 22px 22px;border:1px solid var(--line);background:#12302b;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .6s,filter .6s,border-color .6s}
@@ -40,6 +41,9 @@ const grid=$('grid'), tools=document.querySelector('.tools'), search=tools.query
 const brands=el('div'); brands.id='brands'; grid.before(brands);
 const back=el('button','← All Brands','alt',()=>{brand=null;search.value='';open_('all');$('title').scrollIntoView()});
 back.id='back'; $('title').before(back);
+if(SALE){const promo=el('div','','box promo');
+  promo.append(el('h2','🎉 خصومات تصل حتى %20 من سعر المنتج'),el('p','أسعار العرض ظاهرة على كل العطور · New Year Sale'));
+  back.before(promo)}
 
 const about=el('p','','binfo'); $('title').after(about);
 const inCat=(x,c)=>c==='all'||kind(x)===c;
