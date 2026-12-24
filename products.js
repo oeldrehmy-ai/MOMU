@@ -127,7 +127,7 @@ const PRODUCTS = [
   { name:'Symphony by Louis Vuitton  ' , price: 1635, img:'Symphony by Louis Vuitton EDP for Unisex - 100ml.jpg',type:'both',desc:'Symphony by Louis Vuitton EDP for Unisex - 100 ml' },
 
   { name:'Acqua di GIO Profumo by Armani' , price: 1580, img:'Acqua di GIO Profumo by Giorgio Armani for men - 100ml.jpg',type:'men',desc:'Acqua di GIO Profumo by Giorgio Armani for men - 100 ml' },
-  { name:'Acqua di GIO Profondo by Armani ' , price: 1550, img:'SAcqua di GIO Profondo by Giorgio Armani for men - 125ml.jpg',type:'men',desc:'Acqua di GIO Profondo by Giorgio Armani for men - 125 ml' },
+  { name:'Acqua di GIO Profondo by Armani ' , price: 1550, img:'Acqua di GIO Profondo by Giorgio Armani for men - 125ml.jpg',type:'men',desc:'Acqua di GIO Profondo by Giorgio Armani for men - 125 ml' },
   { name:'Stronger With You Oud by Armani' , price: 1500, img:'Stronger With You Oud by Giorgio Armani for men - 100ml.jpg',type:'men',desc:'Stronger With You Oud by Giorgio Armani for men - 100 ml' },
   { name:'Stronger With You Tobacco by Armani' , price: 1540, img:'Stronger With You Tobacco by Giorgio Armani for men - 100ml.jpg',type:'men',desc:'Stronger With You Tobacco by Giorgio Armani for men - 100 ml' },
   { name:'Stronger With You Parfum by Armani' , price: 1530, img:'Stronger With You Parfum by Giorgio Armani for men - 100ml.jpg',type:'men',desc:'Stronger With You Parfum by Giorgio Armani for men - 100 ml' },
