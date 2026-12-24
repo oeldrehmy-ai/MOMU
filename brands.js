@@ -2,7 +2,7 @@
 (()=>{
 // الماركة بتتعرف من اسم العطر أو الصورة. تقدر تحددها بإيدك في products.js: brand:'Dior'
 const RULES=[['Jean Paul Gaultier',/jean\s*paul/i],['Valentino',/valentino/i],['Creed',/creed/i],['Assaf',/assaf/i],
-['Armani',/armani/i],['Tom Ford',/tom\s*ford/i],['Louis Vuitton',/louis\s*vuitton/i],['Ibrahim Al Qurashi',/ibraq|qurashi/i],
+['Armani',/armani/i],['Tom Ford',/tom\s*ford/i],['Louis Vuitton',/louis\s*vuitton/i],['IBRAQ',/ibraq|qurashi/i],
 ['Viktor&Rolf',/viktor/i],['Yves Saint Laurent',/ysl|yves\s*saint/i],['Hersh',/hersh/i],['Kayali',/kayali/i],['Kilian',/kilian/i],
 ['Parfums de Marly',/marle?y/i],['Billie Eilish',/eilish/i],['Gucci',/gucci/i],['Chanel',/chanel/i],['Dolce & Gabbana',/dolce/i],
 ['Dior',/dior|doir|sauvage|j'?adore/i],['Mancera',/mancera/i],['Lattafa',/lattafa/i],['Carolina Herrera',/carolina/i],
@@ -42,7 +42,7 @@ const brands=el('div'); brands.id='brands'; grid.before(brands);
 const back=el('button','← All Brands','alt',()=>{brand=null;search.value='';open_('all');$('title').scrollIntoView()});
 back.id='back'; $('title').before(back);
 if(SALE){const promo=el('div','','box promo');
-  promo.append(el('h2','🎉 خصومات تصل حتى %20 من سعر المنتج'),el('p','أسعار العرض ظاهرة على كل العطور · New Year Sale'));
+  promo.append(el('h2','🎉 خصومات رأس السنة'),el('p','أسعار العرض ظاهرة على كل العطور · New Year Sale'));
   back.before(promo)}
 
 const about=el('p','','binfo'); $('title').after(about);
